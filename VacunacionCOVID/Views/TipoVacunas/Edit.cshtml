@@ -1,0 +1,64 @@
+﻿@model VacunacionCOVID.Models.TipoVacuna
+
+@{
+    ViewData["Title"] = "Edit";
+}
+
+<h1>Edit</h1>
+
+<h4>TipoVacuna</h4>
+<hr />
+<div class="row">
+    <div class="col-md-4">
+        <form asp-action="Edit">
+            <div asp-validation-summary="ModelOnly" class="text-danger"></div>
+            <input type="hidden" asp-for="TipoVacunaID" />
+            <div class="form-group">
+                <label asp-for="Descripcion" class="control-label"></label>
+                <input asp-for="Descripcion" class="form-control" />
+                <span asp-validation-for="Descripcion" class="text-danger"></span>
+            </div>
+            <div class="form-group">
+                <label asp-for="CantidadDosis" class="control-label"></label>
+                <input asp-for="CantidadDosis" class="form-control" />
+                <span asp-validation-for="CantidadDosis" class="text-danger"></span>
+            </div>
+            <div class="form-group">
+                <label asp-for="IntervaloAplicacionVacuna" class="control-label"></label>
+                <input asp-for="IntervaloAplicacionVacuna" class="form-control" />
+                <span asp-validation-for="IntervaloAplicacionVacuna" class="text-danger"></span>
+            </div>
+            <div class="form-group">
+                <label asp-for="DiasEntreDosis" class="control-label"></label>
+                <input asp-for="DiasEntreDosis" class="form-control" />
+                <span asp-validation-for="DiasEntreDosis" class="text-danger"></span>
+            </div>
+            <div class="form-group">
+                <label asp-for="DiasEntre23" class="control-label"></label>
+                <input asp-for="DiasEntre23" class="form-control" />
+                <span asp-validation-for="DiasEntre23" class="text-danger"></span>
+            </div>
+            <div class="form-group">
+                <label asp-for="DiasEntre34" class="control-label"></label>
+                <input asp-for="DiasEntre34" class="form-control" />
+                <span asp-validation-for="DiasEntre34" class="text-danger"></span>
+            </div>
+            <div class="form-group">
+                <label asp-for="DiasEntre45" class="control-label"></label>
+                <input asp-for="DiasEntre45" class="form-control" />
+                <span asp-validation-for="DiasEntre45" class="text-danger"></span>
+            </div>
+            <div class="form-group">
+                <input type="submit" value="Save" class="btn btn-primary" />
+            </div>
+        </form>
+    </div>
+</div>
+
+<div>
+    <a asp-action="Index">Back to List</a>
+</div>
+
+@section Scripts {
+    @{await Html.RenderPartialAsync("_ValidationScriptsPartial");}
+}
